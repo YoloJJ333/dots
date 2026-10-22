@@ -1,0 +1,9 @@
+[submodule "nvim"]
+	path = nvim
+	url = https://github.com/YoloJJ333/nvim.git
+[submodule "hypr"]
+	path = hypr
+	url = https://github.com/YoloJJ333/hyprland.git
+[submodule "quickshell/yolojj333"]
+	path = quickshell/yolojj333
+	url = https://github.com/YoloJJ333/quickshell.git
